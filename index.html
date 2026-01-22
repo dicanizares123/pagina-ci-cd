@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de Estudio: SoftSolutions S.A.</title>
+    <style>
+        /* --- RESET Y ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+            padding: 20px;
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: #0056b3;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* --- SECCIONES --- */
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #0056b3;
+            padding-left: 15px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        h3 {
+            color: #444;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* --- LISTAS --- */
+        ul {
+            list-style-type: none;
+            margin-left: 10px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #0056b3;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        /* --- DESTACADOS (ACTORES) --- */
+        .actors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            background-color: #eef2f7;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .actor-card {
+            background: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .actor-role {
+            font-weight: bold;
+            color: #0056b3;
+            font-size: 0.9rem;
+        }
+
+        /* --- COMPARATIVA (ESTADO ACTUAL VS SOLUCIÓN) --- */
+        .comparison {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 300px;
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .problem-state h3 { color: #c0392b; }
+        .solution-state h3 { color: #27ae60; }
+
+        /* --- ETAPAS --- */
+        .stage {
+            background-color: #f8f9fa;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* --- FOOTER / BIBLIOGRAFÍA --- */
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Caso de Estudio</h1>
+            <p class="subtitle">Implementación de CI/CD en SoftSolutions S.A.</p>
+        </header>
+
+        <section>
+            <h2>Descripción de la Empresa</h2>
+            <p><strong>SoftSolutions S.A.</strong> es una empresa ecuatoriana dedicada al desarrollo de aplicaciones web y móviles para el sector financiero y comercial. La empresa brinda soluciones de gestión de inventarios, facturación electrónica y sistemas de análisis de datos para pequeñas y medianas empresas.</p>
+            <p><em>El caso de uso es real y se basa en la necesidad de mejorar la velocidad y calidad de entrega de software.</em></p>
+        </section>
+
+        <section>
+            <h2>El Problema y el Objetivo</h2>
+            
+            <h3>¿Por qué implementar CI/CD?</h3>
+            <p>La empresa enfrentaba retrasos frecuentes en los despliegues, errores en producción y una dependencia excesiva de procesos manuales. Esto generaba insatisfacción en los clientes y altos costos operativos.</p>
+            
+            <h3>Objetivo Específico</h3>
+            <p>Reducir el tiempo de entrega de nuevas funcionalidades de semanas a días, mejorar la calidad del software y automatizar pruebas y despliegues.</p>
+        </section>
+
+        <section>
+            <h2>Puntos Importantes de la Implementación</h2>
+            <ul>
+                <li>Automatización de pruebas unitarias y de integración.</li>
+                <li>Creación de pipelines de integración y despliegue continuo.</li>
+                <li>Uso de control de versiones con Git.</li>
+                <li>Implementación de contenedores con Docker.</li>
+                <li>Monitoreo continuo de aplicaciones en producción.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Actores Involucrados</h2>
+            <div class="actors-grid">
+                <div class="actor-card">
+                    <div class="actor-role">Gerente de Proyecto</div>
+                    <div class="actor-name">Ana Rodríguez</div>
+                </div>
+                <div class="actor-card">
+                    <div class="actor-role">Líder Técnico</div>
+                    <div class="actor-name">Carlos Méndez</div>
+                </div>
+                <div class="actor-card">
+                    <div class="actor-role">DevOps</div>
+                    <div class="actor-name">Luis Paredes</div>
+                </div>
+                <div class="actor-card">
+                    <div class="actor-role">Estudiante</div>
+                    <div class="actor-name">David</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Diagnóstico y Solución</h2>
+            <div class="comparison">
+                <div class="col problem-state">
+                    <h3>Estado Actual (Problemas)</h3>
+                    <ul>
+                        <li>Despliegues manuales y propensos a errores.</li>
+                        <li>Falta de pruebas automatizadas.</li>
+                        <li>Ausencia de entornos consistentes.</li>
+                        <li>Comunicación deficiente entre desarrollo y operaciones.</li>
+                        <li>Retrasos en la entrega de nuevas versiones.</li>
+                    </ul>
+                </div>
+                <div class="col solution-state">
+                    <h3>Cómo se atacó (Estrategia)</h3>
+                    <p>Se implementaron pipelines en <strong>GitHub Actions</strong> para automatizar pruebas y despliegues. Se estandarizaron entornos con <strong>Docker</strong> y se integró monitoreo con herramientas como <strong>Prometheus</strong>. Además, se establecieron reuniones periódicas entre equipos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Proceso de Implementación</h2>
+            
+            <div class="stage">
+                <h3>Etapa 1: Inicio y Capacitación</h3>
+                <p>Se definió la arquitectura de CI/CD y se capacitó al equipo en buenas prácticas DevOps.</p>
+                <ul>
+                    <li><strong>Logros:</strong> Configuración inicial de repositorios Git y primer pipeline de integración continua.</li>
+                </ul>
+            </div>
+
+            <div class="stage">
+                <h3>Etapa 2: Despliegue y Expansión</h3>
+                <p>Se integraron despliegues automáticos a entornos de staging y producción.</p>
+                <p><strong>Estructura:</strong> Se utilizó una arquitectura basada en GitHub Actions, Docker y servidores en la nube.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Conclusiones y Aprendizajes</h2>
+            <h3>Lecciones Aprendidas</h3>
+            <ul>
+                <li>La automatización reduce errores humanos.</li>
+                <li>La colaboración entre equipos es clave.</li>
+                <li>Es importante mantener documentación actualizada.</li>
+            </ul>
+            
+            <h3>Conclusión General</h3>
+            <p>La implementación de CI/CD mejoró significativamente la eficiencia del equipo y la calidad del software entregado a los clientes.</p>
+        </section>
+
+        <footer>
+            <h3>Bibliografía</h3>
+            <ul>
+                <li><a href="https://www.atlassian.com/continuous-delivery" target="_blank">Atlassian - Continuous Delivery</a></li>
+                <li><a href="https://docs.github.com/en/actions" target="_blank">Documentación de GitHub Actions</a></li>
+                <li><a href="https://www.docker.com/resources/what-container/" target="_blank">Docker - What is a container?</a></li>
+            </ul>
+        </footer>
+    </div>
+
+</body>
+</html>
